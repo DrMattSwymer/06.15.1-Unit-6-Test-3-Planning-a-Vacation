@@ -1,0 +1,11 @@
+# Student-generated work
+VacationPlanner_*_Progress.json
+VacationPlanner_*_Submission.pdf
+
+# Local and temporary files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+*.bak

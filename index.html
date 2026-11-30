@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Planning a Vacation</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="hero"><h1>Planning a Vacation</h1><p>Research two trips, compare their costs, and calculate a savings plan.</p></header>
+<div class="shell">
+<section class="toolbox" aria-label="Student and progress"><div class="identity"><label>Your name<input id="studentName" autocomplete="name" maxlength="100"></label><label>Class / period<input id="studentClass" maxlength="80"></label></div><div class="save-tools"><button id="export">Save My Progress</button><button id="import">Open Progress File</button><button id="reset" class="quiet">Start Over</button><input id="progressFile" type="file" accept=".json,application/json" hidden></div><p id="saveStatus" role="status">Your work saves on this browser. Download a progress file before switching computers.</p><p class="small">Your progress file includes your screenshots. Keep it in your school drive to continue on another computer.</p></section>
+<nav class="tabs" aria-label="Vacation plans" role="tablist"><button role="tab" id="tab-dream" aria-controls="panel-dream" aria-selected="true">01 <span>Dream Vacation</span><span class="tab-check" hidden>✓ Complete</span></button><button role="tab" id="tab-budget" aria-controls="panel-budget" aria-selected="false">02 <span>Budget Vacation</span><span class="tab-check" hidden>✓ Complete</span></button><button role="tab" id="tab-final" aria-controls="panel-final" aria-selected="false">03 <span>Compare & Submit</span></button></nav>
+<main><div id="panel-dream" role="tabpanel" aria-labelledby="tab-dream"></div><div id="panel-budget" role="tabpanel" aria-labelledby="tab-budget" hidden></div><div id="panel-final" role="tabpanel" aria-labelledby="tab-final" hidden></div></main>
+<footer>Research prices without making a purchase. Never enter payment information for this activity.</footer></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="config.js"></script><script src="vendor/pdf-lib.min.js"></script><script src="app.js"></script>
+</body></html>
