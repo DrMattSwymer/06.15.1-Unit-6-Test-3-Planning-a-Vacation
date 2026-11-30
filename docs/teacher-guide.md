@@ -19,7 +19,7 @@ Put your photos in the `images` folder using the exact names below, including sp
 - Island Resort
 - Ski Trip
 
-Cards show labeled placeholders until matching images are supplied. Mood choices are optional inspiration and do not restrict destinations. No photos are included in this first version.
+Cards show labeled placeholders if a matching image is unavailable. Mood choices are optional inspiration and do not restrict destinations. Destination WebP photos are included in this repository; replace them using the exact names below if you want to use different images.
 
 ## Settings
 
@@ -30,8 +30,6 @@ Change settings before students begin an assignment. Changing the schema or numb
 ## Canvas
 
 Upload the folder's contents while preserving the relative layout: `index.html`, `styles.css`, `config.js`, `app.js`, `vendor/`, and `images/`. Embed `index.html` using the Canvas file URL and your usual embedding workflow. Canvas hosting behavior varies; test your embedded copy in Student View to confirm that scripts, sibling assets, pasted images, saving, and downloads work. An iframe height of about 1000px is a useful starting point.
-
-The separate `Vacation_Planner.html` is a self-contained alternative with CSS and scripts bundled. It still searches for your photos in the adjacent `images` folder. This can be useful if Canvas changes relative script paths; the folder version is easier to edit.
 
 ## Student workflow
 
